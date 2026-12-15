@@ -1,5 +1,7 @@
 # Momozì
 
+> **Hinweis:** Die Weiterentwicklung läuft in [momozi-v2](https://github.com/biolehrer/momozi-v2).
+
 Web-App zum Üben chinesischer Schriftzeichen (Kurzzeichen) – für das Handy gemacht, installierbar, auf Deutsch.
 
 - **Fertige Sets:** HSK 1–6 (HSK 3.0, Prüfungsfassung 2026) mit von Hand geprüften deutschen Bedeutungen und Lesungen; in „Decks“ einzeln zuschaltbar
